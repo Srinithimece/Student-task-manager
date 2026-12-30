@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="dashboard-nav">
+        <h2>📚 Student Task Manager</h2>
+
+        <div class="nav-right">
+            <span id="welcomeUser">Hello 👋</span>
+            <button class="logout-btn" onclick="logoutUser()">🚪 Logout</button>
+        </div>
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <div class="welcome-text">
+            <h1>Welcome Back!</h1>
+            <p>Stay organized. Complete your tasks on time.</p>
+        </div>
+    </section>
+
+    <!-- Dashboard Statistics -->
+    <section class="stats-container">
+
+        <div class="stat-card total-card">
+            <div class="stat-icon">📋</div>
+            <div>
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+        </div>
+
+        <div class="stat-card completed-card">
+            <div class="stat-icon">✅</div>
+            <div>
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+        </div>
+
+        <div class="stat-card pending-card">
+            <div class="stat-icon">⏳</div>
+            <div>
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Add Task -->
+    <section class="task-form">
+
+        <input type="text" id="taskInput" placeholder="Enter Task">
+
+        <input type="date" id="dateInput">
+
+        <select id="priorityInput">
+            <option value="High">High Priority</option>
+            <option value="Medium">Medium Priority</option>
+            <option value="Low">Low Priority</option>
+        </select>
+
+        <button onclick="addTask()">Add Task</button>
+
+    </section>
+
+    <!-- Task List -->
+    <section class="task-list">
+
+        <h2>My Tasks</h2>
+
+        <div id="taskContainer">
+            <p id="noTaskMessage" class="no-task">
+                📌 No tasks assigned yet. Add your first task!
+            </p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
